@@ -1,0 +1,18 @@
+# Upload password (copy includes/secret.example.php to includes/secret.php)
+includes/secret.php
+
+# Editor/AI snapshot folder
+.snapshots/
+
+# Files uploaded through the site (keep the folder's protection + readme)
+outputs/*
+!outputs/.htaccess
+!outputs/README.txt
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
