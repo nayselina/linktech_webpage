@@ -20,7 +20,6 @@ if (!defined('UPLOAD_PASSWORD')) {
 
 const DATA_FILE   = __DIR__ . '/../data/activities.json';
 const OUTPUTS_DIR = __DIR__ . '/../outputs';
-const MAX_UPLOAD_MB = 40;   // php.ini upload_max_filesize / post_max_size are 40M
 const ALLOWED_EXT = ['pdf', 'jpg', 'jpeg', 'png', 'webp', 'gif',
                      'doc', 'docx', 'ppt', 'pptx', 'xls', 'xlsx', 'txt', 'zip', 'mp4'];
 

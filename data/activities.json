@@ -1,1 +1,42 @@
-[]
+[
+    {
+        "id": 1,
+        "title": "Assignment 4 - Ideation Session",
+        "type": "activity",
+        "date": "2026-09-12",
+        "summary": "Selection of Business Concept and Assignment of Roles",
+        "description": "Minutes of Meeting No. 1 for Technopreneurship (ENGG 405), held online via Google Meet on September 10, 2026 (10:00–10:35 AM). Presided by Jessa Mae Codizal and recorded by Naicel P. Apolona, with all four members present.\r\n\r\nEach member presented a business idea based on a real gap in a local business. Six ideas were discussed, and three were shortlisted: Event Services Booking System, Laundry Pick-up-and-Delivery Service System, and Motorcycle/Auto Repair Shop Management System. The group chose the Event Services Booking System because it solves a clear, recurring problem, has a real prospective client (Khim Manalo), and can scale into an open, multi-category marketplace for event service providers in Nasugbu.\r\n\r\nThe company was named Link Tech, and its flagship product was named Occasia: \"Where Every Occasion Comes Together.\"\r\n\r\nRoles assigned:\r\n• Jessa Mae Codizal – CEO\r\n• John Luke D. Reynon – CTO\r\n• Naicel P. Apolona – COO\r\n• Kaye Cee Cagula – CFO",
+        "link": "https://drive.google.com/file/d/1bk-4WOTjpLMdK0ci6ahNIWeRchkZW_9V/view?usp=sharing",
+        "file": "01-linktech-minutes-of-the-meeting-ideation.pdf"
+    },
+    {
+        "id": 2,
+        "title": "Assignment 5 - Customer Validation Board",
+        "type": "output",
+        "date": "2026-10-02",
+        "summary": "Validating Occasia's business idea through customer interviews",
+        "description": "Customer Validation Board for Occasia, a multi-vendor, on-demand event services booking platform with real-time booking management and commission-based analytics. Submitted to Dr. Froilan G. Destreza for ENGG 405 – Technopreneurship.\r\n\r\nCustomer Segment: People who book decoration and catering packages for personal events and look for providers through Facebook, Messenger, Instagram, and Google Search.\r\n\r\nProblem: Package prices aren't fixed, and inclusions, extra charges, and availability are unclear. Providers reply slowly, and once a booking is made there's no clear way to track payments, confirmations, and changes.\r\n\r\nSolution: An Occasia customer platform for comparing complete packages with fixed prices and add-ons, using a cost calculator, checking a live availability calendar, booking and paying in one place, tracking booking status, and viewing real event photos and reviews.\r\n\r\nExperiment: Problem interviews with 10 customers, using 6 open-ended questions. Success metric: at least 70% confirm the problem and at least 70% show interest.\r\n\r\nResult: The metric was met. 8 of 10 (80%) confirmed the problem, and 9 of 10 (90%) wanted the features the platform offers. The most common pains were unclear prices (5 of 10) and slow replies (5 of 10).\r\n\r\nDecision: PURSUE (refine, not pivot). Lead with fixed, transparent pricing and fast answers, add booking tracking and trust features, integrate with Facebook/Messenger and GCash, then test a prototype with pre-sign-ups.",
+        "link": "https://drive.google.com/file/d/1IgoKZSjWtUQhnazv3674vyr6TARMkR7l/view?usp=sharing",
+        "file": "02-linktech-occasia-customer-validation-board.pdf"
+    },
+    {
+        "id": 3,
+        "title": "Assignment 5.1 - Customer Persona",
+        "type": "output",
+        "date": "2026-10-02",
+        "summary": "Customer personas built from event service customer interviews",
+        "description": "Customer personas for Occasia, built from interviews with event service customers in Nasugbu, Tuy, and Lian, Batangas.\r\n\r\nCommon patterns found across the interviews:\r\n• Hard to compare providers because package details and inclusions are incomplete\r\n• Prices aren't fixed, so the final price often ends up higher than the first quote\r\n• Hard to check whether a provider is available on the preferred date\r\n• Providers are slow to reply, which means long back-and-forth chats\r\n• Booking, payment, and updates are scattered across separate conversations\r\n• Reviews, previous work, and fast communication build trust\r\n\r\nTen personas were created: Leonisa Mahumot, Carlo Azuela, Jeanette Dastas, Annie Mayari, Segfredo Cebeda, Maricris Barcelon, Nikka Aira Gatchalian, Abby Rodriguez Aliali, Salvacion Mendoza, and Sherwin Arizobal. Each one lists background, goals, pain points, technology used, needs, motivations, and a quote. Together they show what customers want: transparent pricing, easy comparison, real-time availability, faster booking, and booking status tracking.\r\n\r\nConnection to the business idea: Information is scattered across Facebook, Messenger, and Instagram, so customers need clear service descriptions and standardized pricing. That creates an opportunity for Occasia to offer standardized listings with required inclusions, making providers easy to compare.",
+        "link": "https://drive.google.com/file/d/13aZHLknX4crLAdc_znJUpj7vqPmlybSg/view?usp=drive_link",
+        "file": "03-linktech-occasia-customer-persona.pdf"
+    },
+    {
+        "id": 4,
+        "title": "Assignment 6 - Occasia Prototype Process",
+        "type": "prototype",
+        "date": "2026-10-09",
+        "summary": "Occasia Prototype Process",
+        "description": "A video walkthrough of the Occasia prototype, a multi-vendor event services booking platform for decoration, serving staff, and dishwashing services.\r\n\r\nCustomer side:\r\n• Landing page with how it works (Search, Book, Manage, Enjoy) and customer reviews\r\n• Browse Services with category filters, location, price range, and vendor cards with ratings and starting prices\r\n• 3-step booking (Event Details, Services, Summary) with an event calendar, a mix-and-match service selector, and a live price estimate showing fixed rates and the reservation fee\r\n• Customer dashboard with upcoming bookings, notifications, and real-time booking status tracking (Submitted, Under Review, Confirmed, In Progress, Completed)\r\n\r\nVendor side:\r\n• Vendor dashboard with total services, active bookings, earnings, ratings, and monthly earnings chart\r\n• Availability calendar for blocking/unblocking dates\r\n\r\nVendor Admin (business owner):\r\n• Upcoming events, inventory alerts, and payment overview\r\n• Staff assignment per booking with a staff roster and double-booking flags\r\n\r\nSuper Admin (platform):\r\n• Vendor approvals, categories, commission, analytics, and dispute management\r\n\r\nLogin supports four roles: Customer, Vendor, Vendor Admin, and Super Admin.",
+        "link": "https://drive.google.com/file/d/18_f2tE_a6sg4VWgw6lRcAM4kvq-zPcmg/view?usp=sharing",
+        "file": "04-linktech-occasia-prototype-process.mp4"
+    }
+]

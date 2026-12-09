@@ -44,7 +44,7 @@ $form = null;   // values to refill the form after a failed save
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // A post bigger than post_max_size arrives empty, token included.
     if (empty($_POST) && (int) ($_SERVER['CONTENT_LENGTH'] ?? 0) > 0) {
-        go('upload.php', 'That file is too big. The limit is ' . MAX_UPLOAD_MB . ' MB.', 'err');
+        go('upload.php', 'That file exceeds the server POST limit (post_max_size: ' . ini_get('post_max_size') . ').', 'err');
     }
     if (!hash_equals($csrf, (string) ($_POST['csrf'] ?? ''))) {
         go('upload.php', 'Your session expired. Please try again.', 'err');
@@ -130,9 +130,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $hasUpload = $up && $up['error'] !== UPLOAD_ERR_NO_FILE;
         $ext = '';
         if ($hasUpload) {
-            if (in_array($up['error'], [UPLOAD_ERR_INI_SIZE, UPLOAD_ERR_FORM_SIZE], true)
-                || $up['size'] > MAX_UPLOAD_MB * 1024 * 1024) {
-                $errors[] = 'The file is too big. The limit is ' . MAX_UPLOAD_MB . ' MB.';
+            if (in_array($up['error'], [UPLOAD_ERR_INI_SIZE, UPLOAD_ERR_FORM_SIZE], true)) {
+                $errors[] = 'The file exceeds the server upload limit (upload_max_filesize: ' . ini_get('upload_max_filesize') . ').';
             } elseif ($up['error'] !== UPLOAD_ERR_OK || !is_uploaded_file($up['tmp_name'])) {
                 $errors[] = 'The file did not upload. Please try again.';
             } else {
@@ -288,7 +287,7 @@ include __DIR__ . '/includes/header.php';
                 </label>
 
                 <div class="field">
-                    <span>File <small>(PDF, image, Word, PowerPoint, Excel, ZIP, MP4 — up to <?= MAX_UPLOAD_MB ?> MB)</small></span>
+                    <span>File <small>(PDF, image, Word, PowerPoint, Excel, ZIP, MP4)</small></span>
                     <label class="dropzone" data-dropzone>
                         <input type="file" name="file" accept=".<?= e(implode(',.', ALLOWED_EXT)) ?>">
                         <span class="dropzone-icon"><?= $iconUpload ?></span>
